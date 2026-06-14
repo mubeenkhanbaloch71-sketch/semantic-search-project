@@ -99,3 +99,53 @@ id,name,category,brand,ram,storage,processor,gpu,battery,display,description,pri
 98,Lenovo Slim Pro 9i,Laptop,Lenovo,32GB,1TB SSD,Intel Core Ultra 9,RTX 4060,75Wh,16 inch Mini LED,Creator laptop with powerful GPU and high resolution display,560000
 99,Asus ProArt Studiobook,Laptop,Asus,64GB,2TB SSD,Intel Core i9 14th Gen,RTX 4080,99Wh,16 inch OLED,Professional creator laptop designed for 3D rendering and editing,890000
 100,Acer Aspire Lite,Laptop,Acer,8GB,512GB SSD,Intel Core i5 12th Gen,Intel UHD Graphics,48Wh,15.6 inch FHD,Affordable laptop for students office work and online learning,135000
+101,Google Pixel 9,Mobile,Google,12GB,256GB,Google Tensor G4,Immortalis GPU,4700mAh,6.3 inch OLED,Next generation AI smartphone with improved camera and clean Android experience,175000
+102,Samsung Galaxy S25,Mobile,Samsung,12GB,256GB,Exynos 2500,AMD Mobile GPU,5200mAh,6.7 inch AMOLED,Flagship smartphone with advanced AI features and powerful performance,390000
+103,iPhone 15,Mobile,Apple,6GB,128GB,A16 Bionic,Apple GPU,3349mAh,6.1 inch OLED,Compact premium smartphone with strong performance and camera system,295000
+104,OnePlus 13,Mobile,OnePlus,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5400mAh,6.8 inch AMOLED,High performance smartphone with ultra fast charging and gaming power,210000
+105,Xiaomi 15 Pro,Mobile,Xiaomi,12GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5000mAh,6.73 inch OLED,Flagship killer smartphone with Leica camera system,195000
+106,Realme GT 7 Pro,Mobile,Realme,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5500mAh,6.78 inch AMOLED,Powerful gaming smartphone with advanced cooling system,180000
+107,Vivo X200 Pro,Mobile,Vivo,16GB,512GB,Dimensity 9400,Mali GPU,5400mAh,6.78 inch AMOLED,Premium camera smartphone with ZEISS optics,330000
+108,Oppo Find X8 Pro,Mobile,Oppo,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5200mAh,6.82 inch AMOLED,Ultra premium smartphone with AI photography features,360000
+109,Honor Magic 7 Pro,Mobile,Honor,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5600mAh,6.8 inch OLED,Flagship AI smartphone with long battery life,340000
+110,Nothing Phone 3,Mobile,Nothing,12GB,256GB,Snapdragon 8s Gen 3,Adreno GPU,4800mAh,6.7 inch OLED,Minimal transparent design smartphone with smooth performance,160000
+111,Nokia X50 Pro,Mobile,Nokia,12GB,256GB,Snapdragon 8 Gen 2,Adreno GPU,5000mAh,6.67 inch OLED,Durable clean Android smartphone with strong build quality,140000
+112,Motorola Edge 50 Pro,Mobile,Motorola,12GB,256GB,Snapdragon 8s Gen 3,Adreno GPU,4600mAh,6.7 inch pOLED,Clean Android smartphone with fast charging and smooth UI,145000
+113,Infinix Zero Ultra 5G,Mobile,Infinix,12GB,256GB,Dimensity 9200,Mali GPU,5000mAh,6.8 inch AMOLED,Fast charging smartphone with premium curved display,125000
+114,Tecno Camon 40 Premier,Mobile,Tecno,12GB,512GB,Dimensity 8200 Ultra,Mali GPU,5100mAh,6.78 inch AMOLED,Camera focused smartphone with AI photography tools,135000
+115,Sony Xperia 10 VI,Mobile,Sony,8GB,128GB,Snapdragon 6 Gen 1,Adreno GPU,5000mAh,6.1 inch OLED,Compact smartphone with cinematic display and audio quality,155000
+116,Huawei Nova 12 Pro,Mobile,Huawei,12GB,512GB,Kirin 9000S,Maleoon GPU,4800mAh,6.78 inch OLED,Stylish smartphone with fast charging and premium design,165000
+117,Asus ROG Phone 8,Mobile,Asus,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,6000mAh,6.78 inch AMOLED,Ultimate gaming smartphone with cooling system,310000
+118,ZTE Nubia Red Magic 10,Mobile,ZTE,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,6500mAh,6.8 inch AMOLED,Gaming smartphone with built in fan cooling system,280000
+119,Poco F7 Pro,Mobile,Xiaomi,12GB,512GB,Snapdragon 8s Gen 4,Adreno GPU,5000mAh,6.67 inch AMOLED,Affordable flagship gaming smartphone,135000
+120,iQOO 13,Mobile,iQOO,16GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5200mAh,6.78 inch AMOLED,Performance focused smartphone for gaming and multitasking,170000
+121,Samsung Galaxy A56,Mobile,Samsung,8GB,256GB,Exynos 1480,Mali GPU,5000mAh,6.6 inch AMOLED,Mid range smartphone with balanced performance and camera,115000
+122,Vivo Y300,Mobile,Vivo,8GB,256GB,Dimensity 7200,Mali GPU,5000mAh,6.67 inch AMOLED,Budget smartphone with smooth performance and stylish design,65000
+123,Oppo A98,Mobile,Oppo,8GB,256GB,Dimensity 6020,Mali GPU,5000mAh,6.72 inch IPS,Affordable smartphone with fast charging and big display,72000
+124,Realme C75,Mobile,Realme,8GB,256GB,Helio G99,Mali GPU,6000mAh,6.72 inch IPS,Budget smartphone with long battery life,48000
+125,Infinix Hot 50,Mobile,Infinix,8GB,256GB,Unisoc T616,Mali GPU,5000mAh,6.78 inch IPS,Entry level smartphone for daily usage,42000
+126,Tecno Spark 30,Mobile,Tecno,6GB,128GB,Helio G85,Mali GPU,5000mAh,6.6 inch IPS,Affordable smartphone for students and social media,35000
+127,Motorola G Power 2025,Mobile,Motorola,8GB,256GB,Snapdragon 4 Gen 2,Adreno GPU,6000mAh,6.7 inch IPS,Budget smartphone with huge battery backup,55000
+128,Nokia G60,Mobile,Nokia,6GB,128GB,Snapdragon 695,Adreno GPU,4500mAh,6.58 inch IPS,Durable smartphone with clean Android,60000
+129,Sony Xperia 1 VII,Mobile,Sony,12GB,512GB,Snapdragon 8 Gen 4,Adreno GPU,5000mAh,6.5 inch OLED,Professional cinema smartphone with advanced camera system,420000
+130,Google Pixel 9a,Mobile,Google,8GB,128GB,Tensor G4,Immortalis GPU,4500mAh,6.1 inch OLED,Affordable AI smartphone with excellent camera,155000
+131,Apple MacBook Air M4,Laptop,Apple,16GB,512GB SSD,Apple M4,Integrated GPU,68Wh,13.6 inch Retina,Lightweight laptop with next gen performance and battery efficiency,470000
+132,Apple MacBook Pro M4,Laptop,Apple,32GB,1TB SSD,Apple M4 Pro,Integrated GPU,100Wh,14 inch Liquid Retina,Professional laptop for developers and editors,720000
+133,Dell XPS 13 Plus,Laptop,Dell,16GB,1TB SSD,Intel Core Ultra 7,Intel Arc Graphics,60Wh,13.4 inch OLED,Premium ultrabook with minimalist design and strong performance,410000
+134,HP Spectre x360 14,Laptop,HP,16GB,1TB SSD,Intel Core Ultra 7,Intel Arc Graphics,75Wh,14 inch OLED,Convertible laptop with touchscreen and stylus support,395000
+135,Lenovo ThinkPad X1 Carbon,Laptop,Lenovo,16GB,1TB SSD,Intel Core Ultra 7,Intel Iris Xe,57Wh,14 inch OLED,Business ultrabook with strong security and durability,420000
+136,Asus Zenbook 14 OLED,Laptop,Asus,16GB,1TB SSD,Intel Core Ultra 5,Intel Arc Graphics,70Wh,14 inch OLED,Thin and light laptop for students and professionals,260000
+137,Acer Swift X 16,Laptop,Acer,16GB,1TB SSD,Ryzen 7 8845HS,RTX 4050,70Wh,16 inch OLED,Creator laptop with dedicated GPU performance,310000
+138,MSI Prestige 16,Laptop,MSI,32GB,1TB SSD,Intel Core Ultra 7,RTX 4060,99Wh,16 inch 4K OLED,Premium creator laptop for editing and design work,480000
+139,Razer Blade 14 2025,Laptop,Razer,32GB,1TB SSD,Ryzen 9 8945HS,RTX 4070,68Wh,14 inch QHD,Compact gaming laptop with high performance GPU,650000
+140,Gigabyte Aero 16,Laptop,Gigabyte,32GB,2TB SSD,Intel Core i9 14th Gen,RTX 4070,99Wh,16 inch OLED,Creator laptop designed for AI and rendering tasks,590000
+141,LG Gram 16 2025,Laptop,LG,16GB,1TB SSD,Intel Core Ultra 7,Intel Arc Graphics,80Wh,16 inch WQXGA,Ultra lightweight laptop with long battery life,340000
+142,Framework Laptop 16 Gen2,Laptop,Framework,32GB,2TB SSD,Ryzen 9 7940HS,Radeon Graphics,85Wh,16 inch IPS,Modular laptop designed for upgrades and repairability,410000
+143,Samsung Galaxy Book 4 Ultra,Laptop,Samsung,32GB,1TB SSD,Intel Core Ultra 9,RTX 4070,76Wh,16 inch AMOLED,Premium Samsung laptop with AI features,540000
+144,Alienware M15 R6,Laptop,Dell,32GB,1TB SSD,Intel Core i9 13th Gen,RTX 4070,86Wh,15.6 inch QHD,Gaming laptop with high performance cooling system,600000
+145,HP Envy 16,Laptop,HP,16GB,1TB SSD,Intel Core Ultra 7,RTX 4060,83Wh,16 inch OLED,Creative laptop for design and productivity tasks,370000
+146,Lenovo Yoga Slim 7i,Laptop,Lenovo,16GB,1TB SSD,Intel Core Ultra 5,Intel Arc Graphics,70Wh,14 inch OLED,Convertible lightweight laptop for daily use,290000
+147,Asus TUF Gaming A15,Laptop,Asus,16GB,512GB SSD,Ryzen 7 7735HS,RTX 4050,90Wh,15.6 inch FHD,Budget gaming laptop with durable design,240000
+148,Acer Nitro 16,Laptop,Acer,16GB,1TB SSD,Ryzen 7 7840HS,RTX 4060,80Wh,16 inch QHD,Gaming laptop with smooth performance and cooling system,280000
+149,MSI Modern 15,Laptop,MSI,16GB,512GB SSD,Intel Core i7 13th Gen,Intel Iris Xe,55Wh,15.6 inch FHD,Lightweight productivity laptop for office work,190000
+150,Dell Inspiron 16 Plus,Laptop,Dell,16GB,1TB SSD,Intel Core Ultra 7,RTX 4050,64Wh,16 inch QHD,Performance laptop for students and professionals,310000
